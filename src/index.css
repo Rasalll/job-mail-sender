@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-tertiary-fixed: #fbdae1;
+  --color-on-surface: #e5e2e1;
+  --color-on-primary-fixed-variant: #900039;
+  --color-on-background: #e5e2e1;
+  --color-on-secondary-fixed-variant: #910035;
+  --color-primary: #ffb2be;
+  --color-secondary-fixed-dim: #ffb2bc;
+  --color-error: #ffb4ab;
+  --color-on-primary: #660026;
+  --color-on-tertiary-container: #fff8f8;
+  --color-surface-tint: #ffb2be;
+  --color-on-surface-variant: #e4bdc2;
+  --color-inverse-surface: #e5e2e1;
+  --color-on-secondary-container: #fff1f1;
+  --color-secondary-fixed: #ffd9dd;
+  --color-surface-container-high: #2a2a2a;
+  --color-primary-fixed: #ffd9de;
+  --color-on-tertiary-fixed: #28161c;
+  --color-surface-container-highest: #353534;
+  --color-on-error-container: #ffdad6;
+  --color-on-primary-fixed: #3f0015;
+  --color-error-container: #93000a;
+  --color-surface-container-low: #1c1b1b;
+  --color-inverse-primary: #bc004d;
+  --color-tertiary-fixed-dim: #debfc6;
+  --color-secondary: #ffb2bc;
+  --color-on-secondary-fixed: #400013;
+  --color-tertiary: #debfc6;
+  --color-on-tertiary-fixed-variant: #574147;
+  --color-primary-container: #e0115f;
+  --color-surface-dim: #131313;
+  --color-tertiary-container: #866c72;
+  --color-secondary-container: #dd0055;
+  --color-on-tertiary: #3f2b30;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-outline-variant: #5b3f44;
+  --color-outline: #ab888d;
+  --color-surface: #131313;
+  --color-on-error: #690005;
+  --color-inverse-on-surface: #313030;
+  --color-on-secondary: #670023;
+  --color-surface-container: #201f1f;
+  --color-background: #131313;
+  --color-surface-bright: #3a3939;
+  --color-surface-variant: #353534;
+  --color-on-primary-container: #fff8f8;
+  --color-primary-fixed-dim: #ffb2be;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #e5e2e1;
+  overflow-x: hidden;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: #3d0020 #0d0d0d;
+}
+
+/* Custom Scrollbar for modern high-tech density layout */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #3d0020;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e0115f;
+}
+
+/* Atmospheric effects */
+.crimson-glow {
+  box-shadow: 0px 4px 25px rgba(224, 17, 95, 0.25);
+}
+
+.card-border {
+  border: 1px solid #3d0020;
+  background: linear-gradient(145deg, #1a0a0f 0%, #131313 100%);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-border:hover {
+  border-color: #e0115f;
+  box-shadow: 0px 0px 30px rgba(224, 17, 95, 0.22);
+}
+
+.glass-panel {
+  backdrop-filter: blur(12px);
+  background: rgba(26, 10, 15, 0.85);
+  border: 1px solid rgba(224, 17, 95, 0.2);
+}
+
+.progress-gradient {
+  background: linear-gradient(90deg, #e0115f 0%, #ff2d6b 100%);
+}
+
+.bg-mesh {
+  background-image: radial-gradient(circle at 50% -20%, #3d0020 0%, #0d0d0d 75%);
+}
+
+/* Pulsing accent animation */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 8px #e0115f;
+    opacity: 0.8;
+  }
+  50% {
+    box-shadow: 0 0 20px #ff2d6b;
+    opacity: 1;
+  }
+}
+
+.glow-active {
+  animation: glow-pulse 2s infinite ease-in-out;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "RasalApply",
+  "description": "Smart dark-themed job search automation suite. Upload job screenshots or paste descriptions to extract details via Gemini AI, auto-generate personalized cover emails, edit, and automatically send them with your resume.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
